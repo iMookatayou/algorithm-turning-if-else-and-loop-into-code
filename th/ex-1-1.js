@@ -5,7 +5,25 @@
     - เมื่อ Algorithm นี้ทำงาน จะต้องเห็นผลลัพธ์ในโค้ดด้านล่าง
 */
 
+//list operation 
+    // if else
+    // loop
+    // กำหนดค่า
+    // เปรียบเทียบ
+    // การบวก ลบ คูณ หาร
+    // การแสดงผลลัพธ์
+
 // Start coding here
+function sumPositiveNumbers(numbers) {
+    let result = 0;
+
+    for (let num of numbers) {
+        if (num > 0) {
+            result += num
+        }
+    }   
+    return result
+}
 
 const numbers1 = [3, -5, 10, 12, -7, 0, 8, 2];
 console.log(sumPositiveNumbers(numbers1)); // 35

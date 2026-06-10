@@ -5,9 +5,30 @@
     - เมื่อ Algorithm นี้ทำงาน จะต้องเห็นผลลัพธ์ในโค้ดด้านล่าง        
 */
 
-// Start coding here
+//list operation
+    // if else 
+    // loop
+    // เปรียบเทียบ
+    // การบวก ลบ คูณ หาร
+    // การแสดงผลลัพธ์
 
-const numbers1 = [3, -5, 0, 12, -7, 0, 8, 0, 1];
+// Start coding here
+function countNumbers(numbers) { 
+    let result = { positive: 0, negative: 0, zero: 0 }
+
+    for (let num of numbers) {
+        if (num > 0) {
+            result.positive++
+        } else if (num < 0){
+            result.negative++
+        } else {
+            result.zero++
+        }
+    }
+    return result
+}
+
+const numbers1 = [3, -5 , 0, 12, -7, 0, 8, 0, 1];
 console.log(countNumbers(numbers1)); // { positive: 4, negative: 2, zero: 3 }
 
 const number2 = [0, -4, -1, -5, 6, 0];

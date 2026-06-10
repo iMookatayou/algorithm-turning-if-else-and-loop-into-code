@@ -7,6 +7,18 @@
 */
 
 // Start coding here
+function countDogByBreed(breedArray) {
+    let result = {};
+
+    for (let countpet of breedArray) {
+      if (result[breedArray] === undefined) {
+        result[breedArray] = 1
+      } else {
+        result[breedArray]++
+      }
+    }
+    return result
+}
 
 const breedArray1 = [
     "Beagle",
